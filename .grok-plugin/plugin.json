@@ -1,0 +1,29 @@
+{
+  "name": "ralegal",
+  "displayName": "RA Legal: Turkish Citizenship by Investment",
+  "version": "1.0.0",
+  "description": "Turkish citizenship by investment, worked out for your own family: what it costs beyond the investment, which route fits, the documents each person needs, the rules for your nationality, and whether an application is taking longer than usual. From Ra Legal, an Istanbul law firm (ralegal.com.tr). General information, not legal advice; attorney fees are not calculated. Not affiliated with any government agency. Contact: WhatsApp +90 537 734 82 63, WeChat u.wechat.com/kJBTqlC_DuQnpPKmA8FuTlA.",
+  "author": {
+    "name": "Ra Legal",
+    "email": "info@ralegal.com.tr"
+  },
+  "homepage": "https://ralegal.com.tr/data/turkish-cbi-open-data",
+  "repository": "https://github.com/Ralegal/ralegal-grok",
+  "license": "MIT",
+  "keywords": [
+    "ra legal",
+    "ralegal",
+    "turkish citizenship by investment",
+    "turkish citizenship",
+    "turkey citizenship by investment",
+    "turkey citizenship",
+    "citizenship by investment",
+    "turkish passport",
+    "turkish citizenship cost",
+    "turkish citizenship calculator",
+    "turkish citizenship requirements",
+    "turkish citizenship documents"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "skills/"
+}
