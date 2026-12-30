@@ -1,0 +1,10 @@
+{
+  "name": "ralegal",
+  "version": "1.0.0",
+  "description": "Turkish citizenship by investment: cost calculator, route comparison, document checklist and timeline check, with programme rules and guides from an Istanbul law firm.",
+  "mcpServers": {
+    "ralegal": {
+      "httpUrl": "https://mcp.ralegal.com.tr/mcp"
+    }
+  }
+}

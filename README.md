@@ -12,6 +12,12 @@ In Grok Build, install the plugin with its skills:
 grok plugin install Ralegal/ralegal-grok --trust
 ```
 
+In Gemini CLI:
+
+```sh
+gemini extensions install https://github.com/Ralegal/ralegal-grok
+```
+
 ## Example prompts
 
 - What does Turkish citizenship by investment cost for a family of four buying a USD 450,000 apartment?
