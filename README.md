@@ -6,6 +6,12 @@ Turkish citizenship by investment, worked out for your own family: what it costs
 
 MCP server (no sign-in): `https://mcp.ralegal.com.tr/mcp/grok`
 
+In Grok Build, install the plugin with its skills:
+
+```sh
+grok plugin install Ralegal/ralegal-grok --trust
+```
+
 ## Example prompts
 
 - What does Turkish citizenship by investment cost for a family of four buying a USD 450,000 apartment?
